@@ -716,6 +716,8 @@ make klayout
 - Power/ground geometry
 - DRC marker database ถ้ามี
 
+![Klayout](img/rv32i-klayout.png)
+
 ถ้า GUI เปิดไม่ได้ใน WSL2 ให้ตรวจ WSLg/display environment ก่อน อย่ารันใหม่ทั้ง flow เพราะผล GDS/DEF อาจสร้างสำเร็จแล้ว
 
 ---
