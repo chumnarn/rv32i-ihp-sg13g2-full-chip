@@ -79,3 +79,5 @@ actual timing/congestion reports for the installed PDK revision.
 - The full-chip wrapper uses IHP pad cells and bond pads. A fabrication release
   still requires successful DRC, LVS, antenna, density, timing, and IR-drop
   signoff for the exact PDK and LibreLane revisions.
+
+  ![openroad](img/rv32i-openroad.png)
