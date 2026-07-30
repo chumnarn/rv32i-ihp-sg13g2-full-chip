@@ -699,6 +699,8 @@ make openroad
 - Routing congestion
 - Routed nets
 - Timing paths
+![OpenRoad](img/rv32i-openroad.png)
+
 
 ### 13.2 KLayout
 
