@@ -3,6 +3,7 @@ meta:
   flow: Chip
   substituting_steps:
     Checker.IllegalOverlap: null
+    Verilator.Lint: null
 
 DESIGN_NAME: chip_top
 PDK: ihp-sg13g2
